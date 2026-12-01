@@ -3,6 +3,11 @@
 Cada publicación agrega una sección al inicio. La aplicación muestra las versiones
 posteriores a la instalada cuando el usuario pulsa **Buscar actualizaciones**.
 
+## 1.0.0.2 — 01/12/2026
+- Corregido el error "The text uses font families that are not available: Lato" al generar el
+  PDF. QuestPDF 2026.9 ya no usa las fuentes del sistema por defecto y el archivo de la fuente
+  no llegaba en la instalación; ahora el PDF usa **Segoe UI** del sistema.
+
 ## 1.0.0.1 — 01/12/2026
 - Si el PDF no se generó al emitir, el historial permite regenerarlo: el botón **PDF**
   aparece como **Generar PDF**.
