@@ -135,13 +135,13 @@
       <dsig:DigestValue>CqcZUkf5z9Hjm34DMOSsGaU+6GOO0UoDzwkMVYkxej8=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="FactuCont.dll" size="1315248">
+  <file name="FactuCont.dll" size="1687984">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>aLTZHwrtkmG1gWj58Y4HrcYq+RJ7KkNBRhHX07M5DEI=</dsig:DigestValue>
+      <dsig:DigestValue>ier1jFmUNWSkYjmJnkqOe51N2cD+EaDSc7etJTacuNs=</dsig:DigestValue>
     </hash>
   </file>
   <file name="FactuCont.dll.config" size="1659">
@@ -171,13 +171,13 @@
       <dsig:DigestValue>qdb41xPj8LD56zXVHek+GJLEkVti/Tv8U8KAD47Y/Hs=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="FactuCont.exe" size="158128">
+  <file name="FactuCont.exe" size="525232">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>Z/yheYPZTzEBTT8tu5Pl6jRAixdLZKjZ7H+ScyLY75w=</dsig:DigestValue>
+      <dsig:DigestValue>j/l+8rOcJ60bWUu4OF5DrjjrdJ/sE+soe2d0FmbXq/o=</dsig:DigestValue>
     </hash>
   </file>
   <file name="FactuCont.runtimeconfig.json" size="515">
@@ -306,13 +306,13 @@
       <dsig:DigestValue>BH5IqwWKeDodACHt6awjjhWO1D+iNooV/UzNj5IKtqE=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Resources\factucont-icono.ico" size="5567">
+  <file name="Resources\factucont-icono.ico" size="372526">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>XucDtaUe/6wGdQhSHVhqWAsu0KvygGXOu3dH8U+ZmDg=</dsig:DigestValue>
+      <dsig:DigestValue>8bHqX0Pgv/+VoFUAmMbzyPVKcuMKPWS1jRCY2KrtA9A=</dsig:DigestValue>
     </hash>
   </file>
   <file name="ScottPlot.dll" size="1206784">
@@ -567,13 +567,13 @@
       <dsig:DigestValue>HhNV0aryp1J1+diE280vHHE9StoXgv6DcLwh22rtvDE=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\.package-lock.json" size="76639">
+  <file name="WhatsAppGateway\node_modules\.package-lock.json" size="72092">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>jolwUsZNMIE6jkgp1VlhzI66wM/7jbF9/i3E0BfvrzE=</dsig:DigestValue>
+      <dsig:DigestValue>N+bnlk3K+BRJyKXHdb+RV7n1qP39ZRI358iVvuf9NJE=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@borewit\text-codec\lib\index.js" size="10680">
@@ -1737,22 +1737,13 @@
       <dsig:DigestValue>YGLAcpPKhnI3qlzsNrJmdxFUkUwNaGc3wZatu33l0vE=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Defaults\baileys-version.json" size="41">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Defaults\index.js" size="5120">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>3EDX2iTDgE5OdZIt1UPrchD4R9V/HyucqOBstzMcW1c=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Defaults\index.js" size="3777">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>zz19kVGkaLFkbZclTMoHNgy0W447PUI3NtM6Jqcwp5w=</dsig:DigestValue>
+      <dsig:DigestValue>6J73+zOEyTG5aRhZKxJbu/luXRd8CAOnKuQ358RtfWQ=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\index.js" size="380">
@@ -1773,13 +1764,13 @@
       <dsig:DigestValue>alM+pAvOEt0OnxNs6Y9Ol7KqjodemJh9rTuHmpRmME8=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\group_cipher.js" size="4625">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\group_cipher.js" size="3938">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>FgChoEvxBUVApcGW6SE2Ntm5kSUrGO+9fGk1i0SjxPY=</dsig:DigestValue>
+      <dsig:DigestValue>0F81PlzyqmmO1z1Z18b87207cGcFJyL807nhctgRxu4=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\group-session-builder.js" size="1732">
@@ -1800,49 +1791,40 @@
       <dsig:DigestValue>ryhNo6/X+fa/gWWPiH5K+QCi4Cm4HEzP7YHG1etiWo0=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\keyhelper.js" size="524">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\keyhelper.js" size="507">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>zgV2u0hR4/Fs1Y4GRPmmA3HPOIFWVu+yJF2LaBRzf70=</dsig:DigestValue>
+      <dsig:DigestValue>CiiMnYfNJxZjaHnRs3IfORtpHsiqoWGhz5GwkMKNwbc=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\queue-job.js" size="1504">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\sender-chain-key.js" size="889">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>VhlG9oCr88qEnZl9r6xMz/5CRDXCG08FpGx2j12vJMU=</dsig:DigestValue>
+      <dsig:DigestValue>F2ht0KvHB5l0derKUWclx4P2uR5pW+ODVn1Z1tZC+RU=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\sender-chain-key.js" size="1031">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\sender-key-distribution-message.js" size="2360">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>gANA0u75GZV663Hy7rIv033QmrPGUh2tfvQwmoUjhgc=</dsig:DigestValue>
+      <dsig:DigestValue>eqpG0HTEhOpkxvPQoJxkbwcsia10ZEBt4UypT6ryAtU=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\sender-key-distribution-message.js" size="2518">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\sender-key-message.js" size="2799">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>dmQyYYm14R+uJWA8CS8CoDpwHJE7pm05pdg4CggiVCE=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\sender-key-message.js" size="2816">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>IB2y6Yjqx2Ac4grpbeMm6bKnaE0EvXe2n/8e/IFp+Kc=</dsig:DigestValue>
+      <dsig:DigestValue>Qt4/obbwarcCtgiVvFWlUeb2fhpOIIAX2RVfjUAcbVE=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\sender-key-name.js" size="1226">
@@ -1854,58 +1836,67 @@
       <dsig:DigestValue>F/Cd90hO3yFyIYjX0dBTnWmswaxnvaoN/ut4nxtZ3gY=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\sender-key-record.js" size="1846">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\sender-key-record.js" size="1606">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>aSdeHARyYtz3FbEB3G73m78qyoQ5V8KNQIZwRitbMfo=</dsig:DigestValue>
+      <dsig:DigestValue>fhHZFWesX24RAODiJXxxZl76HOI/rJdJxbiKuqOmf8k=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\sender-key-state.js" size="4190">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\sender-key-state.js" size="3403">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>LHBjAMpGjs17XTFwSFXeO3KkRhk+mZZV+Rrt+Fs9mu4=</dsig:DigestValue>
+      <dsig:DigestValue>689YdcZnma9fDbsFFQT2KjDP/PJM9ie/hY22PQdn28g=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\sender-message-key.js" size="836">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\Group\sender-message-key.js" size="819">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>WqXrJDVJRbuhDwAS6/lpkeR+BytzlWcALSCox5g5HlU=</dsig:DigestValue>
+      <dsig:DigestValue>SvpKsxpufnav8OGfnE/wI+JiyUg7sHVVkjCk5REIt3A=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\libsignal.js" size="6286">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\libsignal.js" size="20598">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>dllcjaPy2eynn28NRloFFsrsd81zYX6s5uzO0fI7UIA=</dsig:DigestValue>
+      <dsig:DigestValue>3WoDSQZ6Ex6JMZBkDFHB3VZviOaVuKhpWS/4cX3aSQ4=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\business.js" size="8680">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Signal\lid-mapping.js" size="12166">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>YEdyoZz28lVMnvD9OAKWkR6bfG6kTAUYcgTtgXl7WQ0=</dsig:DigestValue>
+      <dsig:DigestValue>uEDzWjv/bxcnBx2yDwc/HcEdaAZBOrTDupl7RsvvQH8=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\chats.js" size="35829">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\business.js" size="12750">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>nu9INWUp2QeOCgmulNRD4pwnlaDIbGTz1HWAmUiErdQ=</dsig:DigestValue>
+      <dsig:DigestValue>F0vOOEO+UqFxwvHJY1DVUgnuO/wGTBLRFLO9M2G8lQg=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\chats.js" size="49129">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>HnCup7EWTZJ1emPufzdc9TfHyRJkeMbnu/Ha+TCrtpE=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\Client\index.js" size="93">
@@ -1926,58 +1917,58 @@
       <dsig:DigestValue>qjMD+2IcavrPSS7G8PPXvQrYxLf2RfxQdvog1NEo6os=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\Client\websocket.js" size="1621">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\Client\websocket.js" size="1758">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>VjVYI/9JpGtIidbKtmimiYWVsxK2xz1KJn023BqIsUA=</dsig:DigestValue>
+      <dsig:DigestValue>M0S8+Ah1HUzx0llwrVlFwTDn8U0igU98L2rBp7BefeA=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\communities.js" size="14840">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\communities.js" size="18403">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>BCIsgycN6hOr+s0rnIL8s9ms9WdPsJeY7uDItIn9UB0=</dsig:DigestValue>
+      <dsig:DigestValue>Jd2NhcZvKNhQuxyFg/1MAUt5pOIozHuj4v6TYAne8GI=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\groups.js" size="13587">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\groups.js" size="14903">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>LoW/MHbgt/e2lUB8Oq3di5Ky5MHTv+3SqKp/po6cacs=</dsig:DigestValue>
+      <dsig:DigestValue>1rxlYTjLIwoIdIXkhzMBcq3P3Wgvfx4c13o4oUID8ZU=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\index.js" size="673">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\index.js" size="388">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>kayjCGARP7IqqOYXwU6eulZwodVPIu94ZgddIkZOn7c=</dsig:DigestValue>
+      <dsig:DigestValue>6OiaHEHwoVPN6pmXWnrxBuWFTgLubv1ga0ChOCHotXw=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\messages-recv.js" size="49192">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\messages-recv.js" size="87421">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>+UmhjuHf71CgCnZ7wv1eaW3HssGvOGoxtKx/uxZ7ZRk=</dsig:DigestValue>
+      <dsig:DigestValue>hQRF5vngdrG+uYA0y8XPeVYt/aJqRPWodKhONgm/1xA=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\messages-send.js" size="30972">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\messages-send.js" size="53807">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>V41JoG+GL0cafWzCyFW9UieHS4p5nK+LefRicgUTbrc=</dsig:DigestValue>
+      <dsig:DigestValue>gTh/ALRX6ii0gbEyC/2/Wtp2YwX28rxwM5MfSYEVGdw=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\mex.js" size="1771">
@@ -1989,31 +1980,22 @@
       <dsig:DigestValue>2N/v2Yxcx7Ti0ejBz0Qw3ULY9L4voPetlllQMQ5GCeE=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\newsletter.js" size="7249">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\newsletter.js" size="7343">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>2S7WHSu15Ro9/uEtD49M0VrDICLMHOsbzNo8GhXmARc=</dsig:DigestValue>
+      <dsig:DigestValue>3zUk4dlgdbKaIIhLKzRG76TR1H9Z8i4J5pjOLOyPXlQ=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\socket.js" size="24696">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\socket.js" size="40080">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>LRarE0ZKFVo0QfSXrnYl0XYKBlRlmuQio2HgyZ+xzAw=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Socket\usync.js" size="2095">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>djrQ/XPkJDLYWoFc3hCZ8vxPzrMau1j2jXzZwHQ854U=</dsig:DigestValue>
+      <dsig:DigestValue>/4sZ/wJJH6CA7jcfBm1JyUrLkDIH3Q2f21VI5aWU+0o=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\Auth.js" size="43">
@@ -2023,6 +2005,15 @@
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
       <dsig:DigestValue>Vw1cty10+qRDdePs0d78IXtuqe5Gh+gfwOghYdTE+w0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\Bussines.js" size="47">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>xTTlUcr4UdNrkuRlA4TJ941jgqH+4KAdy/rnXQlmLmo=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\Call.js" size="43">
@@ -2070,13 +2061,13 @@
       <dsig:DigestValue>SN5St5ob9lUXcmeYDMkYtf3S+hwGOM699YoRRnCHosk=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\index.js" size="1319">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\index.js" size="1312">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>JCbf4WYtWfXk1dU4utZkOugr0rZLh7b3mujtO6aUYlE=</dsig:DigestValue>
+      <dsig:DigestValue>EyTIm+mKNzHtLyYWlltkV+uesf/rDYg8RBYsFenL+wM=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\Label.js" size="1251">
@@ -2097,22 +2088,22 @@
       <dsig:DigestValue>FWaLaqZzZF2Sbb8gBmPkBgLoWlEg+VZZbnhtlpbmXgY=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\Message.js" size="334">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\Message.js" size="494">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>Vxku6HkGJGTqxa2p6Usi5Q57+fQhxwsUuShsAYteFFU=</dsig:DigestValue>
+      <dsig:DigestValue>CYquk4oqYEe9QjhESYTknpIQ4WQhguO661P5HknIASs=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\Newsletter.js" size="1601">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\Mex.js" size="2020">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>OZr4IpIhbCjtelJgIVN0H9f3YQUQM2qiMVERO+r3ZpI=</dsig:DigestValue>
+      <dsig:DigestValue>obnuWiFq5lmuPt1eZPwIIqd9IGW6c4sIemNgwRu/B9M=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\Product.js" size="46">
@@ -2142,13 +2133,13 @@
       <dsig:DigestValue>NhjXCPXuIXVmpUernkL/74lITpnvJUnHXhRk9p0upIQ=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\State.js" size="792">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\State.js" size="4302">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>DZ3Lkew9dFQeTXeKeTzUhDSkUBPXejccXldo4Ef+XhA=</dsig:DigestValue>
+      <dsig:DigestValue>pogop0J+T3O8QBibRzoNe4iP58tsNlqCzhbksXQgLkI=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Types\USync.js" size="82">
@@ -2160,22 +2151,22 @@
       <dsig:DigestValue>t3EM84Acj4BhOwRZuOinYv+f6idBmHlX94YtR59L9pg=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\auth-utils.js" size="7268">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\auth-utils.js" size="11477">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>XSKR6sJTKDHvhf6uoEOK6fQhmYE0Z3HU7SmjDdq1Y0Y=</dsig:DigestValue>
+      <dsig:DigestValue>2FsHhjUHI1QHo6FDD7sc+uEIxAI/dGxQOT2ZM1eMrxU=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\baileys-event-stream.js" size="2076">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\browser-utils.js" size="1042">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>tSXgdRKzJi2w+TE65AemKjDLl16NYIAcZDatQNpzKjY=</dsig:DigestValue>
+      <dsig:DigestValue>kMOiurbqdz3X5tKGoLfbIKSaenwasG6F+y/wCPVqasU=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\business.js" size="8329">
@@ -2187,76 +2178,94 @@
       <dsig:DigestValue>rJr/8pqX15eM2Y0u0E1wdy3pK9z/0Bjk2ehd2Am4Hgk=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\chat-utils.js" size="30144">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\chat-utils.js" size="35443">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>9vAAl3YWcP/UZNb/g9XEhTMOV2Zou5gAAS69ZjLZuAE=</dsig:DigestValue>
+      <dsig:DigestValue>CoQA547oJzCZEbA28vG2VuzY741foenATaUwi+06mTI=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\crypto.js" size="5872">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\companion-reg-client-utils.js" size="1922">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>1rzRlFhtEMdOM+DJ2LX9ukW2lbUh4wowWnbp7IjSPe8=</dsig:DigestValue>
+      <dsig:DigestValue>3uNtv1w2orD1rc0RTdzEXEhH5OLq/G3EJm6BqH9v+yM=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\decode-wa-message.js" size="8260">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\crypto.js" size="4938">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>HFA3LiQrp99qMH8Lz1M7cHrBpIZokf1I6cEn6ReT4JI=</dsig:DigestValue>
+      <dsig:DigestValue>TRKHNpGwpQ59t1t+ad838PLw6/DpP2L6fL2p/x7Mmdk=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\event-buffer.js" size="20231">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\decode-wa-message.js" size="13553">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>0tmnsmho3jCGv0RFdvQb6ylsCGd2fLV4L800q2KBo3w=</dsig:DigestValue>
+      <dsig:DigestValue>3dL5DlOLUJ6DqAo+UZj+ztAzckCIXwq/dcc1KjSv58w=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\generics.js" size="12539">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\event-buffer.js" size="25593">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>I4ADsWtbxLM94/fWKZLshM4bZqyQyibP4LQZAqWzSQ0=</dsig:DigestValue>
+      <dsig:DigestValue>CdqaiSZoCEwwFhCKhVF9YnAir9L/V6uc+X9gUbTb1Qk=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\history.js" size="3602">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\generics.js" size="13867">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>vEPbE3gR9sC9moZVjB3mRV6aN5jQxswC4/8lr9y8vyA=</dsig:DigestValue>
+      <dsig:DigestValue>1eUXR1T1HyAqoaNSApq0F8FPCC6WFperrxnMZzh1S7s=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\index.js" size="633">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\history.js" size="5986">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>khfb6eAThtMwTEhMJV2ues52IYr0z+T1GGgh7B+lnxU=</dsig:DigestValue>
+      <dsig:DigestValue>6QMVKeKLZgcheKs2QRIHJzDhLW3YVJUeZYtLVlnqanM=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\link-preview.js" size="3424">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\identity-change-handler.js" size="2288">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>9CuxLcx1RGbmOpcMROdO7vOoCTVfiDCjuwln+/ifXlE=</dsig:DigestValue>
+      <dsig:DigestValue>Le0iopzSfKOGV+cG8jrQisksT7E3UCwjl3PYeBWvAqQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\index.js" size="798">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>i2mHsTf3dEBR71WQf7NKhuCSVEs0SeASHPBPmf+eAQA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\link-preview.js" size="3432">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>iV8fovJlzCFNWnpFipV0qIx/FHC5DG2qsQEqbGHPNxY=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\logger.js" size="131">
@@ -2268,67 +2277,130 @@
       <dsig:DigestValue>Abb6otin2+gCcd0MEtZ/ZFhXizByhitToM2R+6pJEUM=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\lt-hash.js" size="1772">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\lt-hash.js" size="414">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>KdUesGCiwGQF5puyD5EfKozMUZTZeVLoLZjLFpU/smw=</dsig:DigestValue>
+      <dsig:DigestValue>E+4YJDqofYZjDNFH0XFRnePQpCue68J5hIrxHMS93Gw=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\make-mutex.js" size="1228">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\make-mutex.js" size="957">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>YXIhRoUXI+pLCsXsoId2Itug6GjG2aaq0iyNOsqjzMM=</dsig:DigestValue>
+      <dsig:DigestValue>sfCSJujA0VLo3/KskhUQUG7SBFiIzifzxZ9du7MIFjM=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\messages.js" size="31063">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\message-retry-manager.js" size="10388">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>kicQkg/awjStT4FFRNSCpIWpYYaGNAIjRdFQgGRqxxY=</dsig:DigestValue>
+      <dsig:DigestValue>dtkzBUoHQjVlFN29Yz2hbPulHDpOQ0HgSEJFrmR6JrM=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\messages-media.js" size="24767">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\messages.js" size="36264">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>4DcNNNPo8xoaz6af+Aq+W8pFULlLpsPGNee3nUYdAg0=</dsig:DigestValue>
+      <dsig:DigestValue>Pd6EHDyqBpiGJQfmxCaGAElCiIFxOfMxUvSQ86cVhh8=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\noise-handler.js" size="5804">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\messages-media.js" size="30305">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>ewQtYMGuv58HUgH0TPdw9L+LLQbUldfcKCDnOxBE+iE=</dsig:DigestValue>
+      <dsig:DigestValue>InMLyT8XKOa1hm+NUK9nzcr/biOhJgRQrHtL0ILhh8A=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\process-message.js" size="19969">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\noise-handler.js" size="7896">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>E0H+c4qarKbgg9piSAHW4DFHT4MMj7KI0dY6TFByv/c=</dsig:DigestValue>
+      <dsig:DigestValue>lw+VJs4OWmvr+Tcyiz2DWWapKCwNIy8xtcC7KDUxr+g=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\signal.js" size="6218">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\offline-node-processor.js" size="1710">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>3gFsvToEzm2VOuiZSCEpDGTlx8yWJJp6Q1y0iB3iTWI=</dsig:DigestValue>
+      <dsig:DigestValue>fFDepIoPK+YoS1iOpE9la5kDybURKxBNh5HNFBHMeEA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\pre-key-manager.js" size="3929">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>OdWi9EaJQmUYVHTuYqlb0wqEOPeeEK1ooN5PBlsTcfw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\process-message.js" size="31277">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ug9z2lu//UYj/0QRqm7ln4kHAUWzLpAJW0uDDt/rR5M=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\reporting-utils.js" size="8701">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>aoldQGM2JLuO9MsYkOkesTkVAUu5mnZ9uQMs2MvkhNI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\signal.js" size="8416">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>yd3WPV6GcLbdId+A6a7JeKeYtEq0ppx8907w3tLtU/Y=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\stanza-ack.js" size="1107">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>MVfVjrzw6AAjKv1VXXveIjOwbu8/UwUk/o4VTyIVOLI=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\sync-action-utils.js" size="1680">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ECqQuKZizjdKYjhTctIfLgOVkq7YqnijLMsZBxRAbJQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\tc-token-utils.js" size="7203">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>SJVUwmEZoWfu794orEoC+S/utekXTAUMWXBUCeKBxqo=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\use-multi-file-auth-state.js" size="4454">
@@ -2340,13 +2412,13 @@
       <dsig:DigestValue>Od4JOHPcZ1+kU6Y2NhidqmXsjPSlsC6sRgAbRU+G+Kw=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\validate-connection.js" size="7411">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\Utils\validate-connection.js" size="8433">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>PbjtWTCqqnsIuU2neUqF4N7G663xRgOh3a5W6IVNRQ4=</dsig:DigestValue>
+      <dsig:DigestValue>6vdH0YV7/qKAE9BldRQmyIk+Vz0DUW8TCE8B9XxVNMY=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WABinary\constants.js" size="25700">
@@ -2358,31 +2430,31 @@
       <dsig:DigestValue>nztgZMBSzlGeJo50EI6nZmnHvxiMQ+K09ZChRxAih80=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WABinary\decode.js" size="7455">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WABinary\decode.js" size="8555">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>9jwJe6sdeofTGKr60qf1BVjj0RXJuYkzF8aIes3HR9w=</dsig:DigestValue>
+      <dsig:DigestValue>UZ7hK/Vfy4bGLgomZ6kpCFnQyLFOD2k17htVIIjR9uw=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WABinary\encode.js" size="7206">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WABinary\encode.js" size="7286">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>cc2N8UerCPauCiznJ+lHUJpsprEqrSmtENAJSUMt0dw=</dsig:DigestValue>
+      <dsig:DigestValue>K7T6cA1y1XRav2DZVB9VRTXT9FmuAdKA3G0TmqodyO0=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WABinary\generic-utils.js" size="3299">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WABinary\generic-utils.js" size="3656">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>NRsnpJgYgqDNL/eENHOy2OKjEKrsXN3yOpR352BuxEU=</dsig:DigestValue>
+      <dsig:DigestValue>zqItEOkULJx4T8VZHI0kr0OBKx+NSnuZ8bsby+clDaA=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WABinary\index.js" size="187">
@@ -2394,13 +2466,13 @@
       <dsig:DigestValue>7f0hf270+3JKe0pcW/RVpGA4gv1fdNJssGWpgbeGS58=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WABinary\jid-utils.js" size="2134">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WABinary\jid-utils.js" size="3696">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>+AOEb/+4f43gUstsJMKhj2wlW/TQ/ALd9waBYAgcjnc=</dsig:DigestValue>
+      <dsig:DigestValue>19ht+YxPd8+/3vM3kQxmtrQpxv2UemjHEZB+y/dE94Q=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WABinary\types.js" size="78">
@@ -2421,22 +2493,22 @@
       <dsig:DigestValue>sbMNrhovqK2wzT94ubNBmu0zSm+BMZAxLtUtPCtQhhI=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAM\constants.js" size="517924">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAM\constants.js" size="831369">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>KrRZZmDULm+b2O5POy8GZaArqxc3yoFuKSHkAPnvrVg=</dsig:DigestValue>
+      <dsig:DigestValue>s2w08ACbWGbQX/2EaXWncqQLWb9TdTICCZuUQy9hD3M=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAM\encode.js" size="5873">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAM\encode.js" size="5837">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>bgDJSqdV7lTwlicWRsLTRbp81SZOVKDrooEQaA5hst4=</dsig:DigestValue>
+      <dsig:DigestValue>YHXtmPdXw/yFArBv6uS81aRxRHF9AMgG2Ber04mDc5w=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAM\index.js" size="127">
@@ -2457,13 +2529,13 @@
       <dsig:DigestValue>AkOgaMKm4gpZCUcH+9P7lUAlV/b4U6cjFBruYKxX1zM=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\Protocols\index.js" size="212">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\Protocols\index.js" size="256">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>dCMMZZ/AzU3IHOywOH1aKnd7cmKCS820DXKsDm90mCE=</dsig:DigestValue>
+      <dsig:DigestValue>rFE2PCHg3F3HQX+vJzrUss0EEyfJ9JKoonqcy4den38=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\Protocols\UsyncBotProfileProtocol.js" size="2065">
@@ -2475,13 +2547,13 @@
       <dsig:DigestValue>ahdRlTlTWkr6lV0WRQRez9WKRgQ3zFou8BxwntIWR40=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\Protocols\USyncContactProtocol.js" size="753">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\Protocols\USyncContactProtocol.js" size="1330">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>39w1c3jkfBE5PFbnLqmysbmf+c2HhdF/3c8yeCQQfXY=</dsig:DigestValue>
+      <dsig:DigestValue>7fyN3ccC30FshACMb6/TMSH1xrbm/vaUrzdxiwhHOsc=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\Protocols\USyncDeviceProtocol.js" size="1975">
@@ -2502,13 +2574,13 @@
       <dsig:DigestValue>zhqjhZGWvNpTWxSu0heBKaGo8mFvZD/boHXlhy2rdlU=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\Protocols\UsyncLIDProtocol.js" size="410">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\Protocols\UsyncLIDProtocol.js" size="582">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>tJXDzUu7FHYc6u7lul52kgY5V3fCCddIJGyLFOaSTEU=</dsig:DigestValue>
+      <dsig:DigestValue>3KmhDxb2x0XlZkHVKHJB/EUl5s5HGNOa8t+UdsCz3RA=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\Protocols\USyncStatusProtocol.js" size="1034">
@@ -2520,22 +2592,31 @@
       <dsig:DigestValue>sQDYZmBsm/xhexbOmUALudutv9t64yXt3ObG8UDunyg=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\USyncQuery.js" size="3237">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\Protocols\USyncUsernameProtocol.js" size="645">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>nTQiuLzjhwOFZj4kdjjcQl6Y9oZBUksZS/Q8NQgJtIw=</dsig:DigestValue>
+      <dsig:DigestValue>gushGeFZxeq9Iv3Y+DXsLeeD84iWuObOfb7wX+rVYA0=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\USyncUser.js" size="446">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\USyncQuery.js" size="3533">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>IFk9oqofgCT+G0k9gb/5mqvPRGgwz0tv6f8IgXkjhZk=</dsig:DigestValue>
+      <dsig:DigestValue>PGGgLC25CUNNnkMstHbfx94q/m2fPRmlf509mqkiACs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\lib\WAUSync\USyncUser.js" size="638">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>T5NGbCKc/BP8eWunF2K/ZR9h3+Ok1ip5G3acKTFzCnw=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\LICENSE" size="1083">
@@ -2547,49 +2628,49 @@
       <dsig:DigestValue>DYFLOxWuKEAcMtPQBCyVN/Eha+dlhQ/bNq1QejzJCqQ=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\package.json" size="3074">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\package.json" size="4340">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>cBe28HOtqFm3psAhnRyPkS527LU322XpPmRfaS6fDqI=</dsig:DigestValue>
+      <dsig:DigestValue>tfTy0aivJyOeDphpWUNFtdmezBAhk7mBFzMsrf/OvA0=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\WAProto\fix-imports.js" size="674">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\WAProto\fix-imports.js" size="3722">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>sk0I5Uqf4issk8iQ92t2u5z2HdU2uvJ/FPqHef8d8yc=</dsig:DigestValue>
+      <dsig:DigestValue>kJs3eyHoCDvdHTjMJ3zICPXZKClvlAWtCeT2vkLB/rk=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\WAProto\GenerateStatics.sh" size="137">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\WAProto\GenerateStatics.sh" size="302">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>bFP3lS8nqxPD5Q1ryfAVvagCcKIfFjrKCD7NMywOeQI=</dsig:DigestValue>
+      <dsig:DigestValue>93y5OuIKRpxuN0N9bTcight9GZMEoUjKiUzzZzbwnBA=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\WAProto\index.js" size="8236422">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\WAProto\index.js" size="4435208">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>vMGB9SR6uaVnR8ZozPpWg3LILmQPMIlX2j/sZIXWfWM=</dsig:DigestValue>
+      <dsig:DigestValue>h8GMhg4X7Gbs1eHl1M+VqQG8SWjTMYrZI4pm4g7uFoQ=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\WAProto\WAProto.proto" size="149731">
+  <file name="WhatsAppGateway\node_modules\@whiskeysockets\baileys\WAProto\WAProto.proto" size="175386">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>+06JGd39Jp97Nvu1LQOGjPR/b+vgYYteJ6u8lqMuo8s=</dsig:DigestValue>
+      <dsig:DigestValue>S6tTJBhtr43lq1klSO6A38dTZRZn+pQR4GZoN/kOTI0=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\accepts\index.js" size="5252">
@@ -2617,105 +2698,6 @@
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
       <dsig:DigestValue>5XFtXZOdsIxcKOxq6G7We+UyD5EIniZz/KHFuHbleqM=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\agent-base\dist\src\index.js" size="7910">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>E7bWWLSSeWRhNY4Z/h3jBmWrLvsExya4JTA1LNNk1Kw=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\agent-base\dist\src\promisify.js" size="495">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>fbHiisGbOL6M8+3srGbHCEuwC2X2dVqDMJvPEFZLV3E=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\agent-base\node_modules\debug\LICENSE" size="1139">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>OmHGyWyvXB2bYj+5sEyCK3g9/LeKp+ScdqP2Q+btf5U=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\agent-base\node_modules\debug\package.json" size="1479">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>6o4z1j/l86TDZgm2w9+OLvH4uLovw6Lh5TyycpHzhK8=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\agent-base\node_modules\debug\src\browser.js" size="6103">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>GZIGcfWQL2StjqEXZ/pQ6p16ca4Lff97pWk8AHWvx2M=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\agent-base\node_modules\debug\src\common.js" size="6915">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>2+g9K7WDfzxNf+U3uABMWFmHJw7O7VsGuOB43rCuIUo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\agent-base\node_modules\debug\src\index.js" size="314">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>qhJ/8XUrfZx0FcXHu2mU2apyK4G8vKtL1IMWsBPSO/M=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\agent-base\node_modules\debug\src\node.js" size="4728">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>17JtfJL46neUt3zhHzwRzRjJCE33w1fjxwJTRPooqsY=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\agent-base\node_modules\ms\index.js" size="3024">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>5fC2qUapsrNWooVXcoQQcX31TqL1me22GfmDnfa3sOk=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\agent-base\node_modules\ms\package.json" size="732">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>GmtNlzl5DAuUq5bIzAUH4oHBZMMR/0+/Xlf7jSYpC0A=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\agent-base\package.json" size="1635">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>BdqmGeUWhv0h0V+Yf5Q/ZpLFa59In1VcuvQqQmPVxeg=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\ansi-regex\index.js" size="350">
@@ -2797,177 +2779,6 @@
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
       <dsig:DigestValue>XF4OEM+iPxY9H+aKpXqIHQnKw51yDhNhxpe4bE0z4PU=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\bench.js" size="1256">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>tsSgWMT9A5APN4bvIWMi1XVT7IOZjhm21VfcOaz9L58=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\index.js" size="156">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>OXRB/Xi2nXvaqkig81TI0HCGokQUZVsGAatPDCbhXy8=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\lib\abort.js" size="497">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>LGTibb0X9MXungF6CYzaQOXrIjSonP60Yof2N4t0pmo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\lib\async.js" size="599">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>zJGspbZniCUrsBIH7Hl0GetK3ZC4h0A5XoGNEvx3v4c=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\lib\defer.js" size="441">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>keT/sRS01gr42hd+s4jVB6E9ybxEn2ji1JEgg8vCsfc=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\lib\iterate.js" size="1794">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>HtUDM23E9LJShSxF+OoLO4656rkN+hEYnZ0A3oiAELo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\lib\readable_asynckit.js" size="1611">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>ojxBOgWfRCLOA/Is0qNzsvppMKxHzBA6Dn4mpu5tBgI=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\lib\readable_parallel.js" size="673">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>0lT8DcIetGCDNqRiWStEy7yrlU07aQSiakdm4D3M4gI=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\lib\readable_serial.js" size="655">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>t5Y3UU22ce89zs3lIwF1QsGeY/jrk8Wlq0Ky8FvMmp0=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\lib\readable_serial_ordered.js" size="941">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>nd2ny2xUpnLYp+jN0CnUTjUzX3+m5hAtrwyfYBN7Wa8=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\lib\state.js" size="941">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>nD/pIc4cIFxizhzKl+HrkzXz3fBmYmo2yaRL1ZvXots=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\lib\streamify.js" size="2964">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>YRLM4kYPD9pLKE2JMyn6aoFKht1GFPeCurwvfennrAo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\lib\terminator.js" size="533">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>ruzwo8nhQbo/dxFCZDjeIXJSGpKzfsMVewTho44ze9A=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\LICENSE" size="1078">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>GVMVDV1LEMdULO5vbgxhOyaCVFIz8GnXXP/xk2OGzhA=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\package.json" size="1611">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>Y+uf9jvi4kHuboBDTUZB1um1FX2IvTu7aS/LLfyNpKk=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\parallel.js" size="1017">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>Upblw1ga2dwfBK7a8RMt+XNsWAoyaXDjl1hW9zrr+uo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\serial.js" size="501">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>ub0ed2q5w4atKoMuDALbmAzfwSdsqZaWl4RcfkW3eV8=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\serialOrdered.js" size="1751">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>bui0xeje2UTQr8VeuimMK60cYh2xr1a0J+lhF89j5Bs=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\asynckit\stream.js" size="703">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>fTmGyLWgkC2iNWl9zSsIBhehSKxQWulZ56IxVqIE+a8=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\async-mutex\es6\errors.js" size="218">
@@ -3184,744 +2995,6 @@
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
       <dsig:DigestValue>MZaC3f4TiflpG12f2fms2FHY4C89eAs9mBtdgNncLig=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\dist\axios.js" size="236176">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>Wa+VTUbZgj3SVG3kj1G1f8NlsgML7hEaYk7BIXSwRvE=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\dist\axios.min.js" size="77016">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>GbyN2857NQMK3TomxDozBmmQVUNZ1bg3SGlDFeWA5Ak=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\dist\browser\axios.cjs" size="186556">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>TK0qyfhdt2ccFArWzimK4FKxR7cK3d2xAqaCW1gE00k=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\dist\esm\axios.js" size="187560">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>cBCSgSyrwyG0649LO15sYqZCpQIMwAvFsFMJkjFUNSE=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\dist\esm\axios.min.js" size="59020">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>NGNwSMjvbegiBOcGLuO+X008OazhbZc2CMhGEa2A9s4=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\dist\node\axios.cjs" size="261413">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>KBfoff7vbeG7oJtUpssFVmGb76qnWOK71kLS6mvfqZI=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\index.d.cts" size="25077">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>f42q5erU66xyPaH9AG9B0dT7tAx59oqcwK+cleit8l0=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\index.js" size="704">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>QihqFY6o3GJE5+mFt8GV1PC6Jbl8klAwXmBJKPhRN4w=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\adapters\adapters.js" size="3505">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>LT30mTcmTLd9365RIb+xX2Bra410WC2kaRvKmD/IGl0=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\adapters\fetch.js" size="24079">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>F2f/I0mZ0vBfmkFS+1NC+59U3X2QyvIaMyrj530jKgA=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\adapters\http.js" size="56092">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>oLpUVYJjvF60vD0G4JqIX8tHqM9hxJzX7gE54vUMAHs=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\adapters\xhr.js" size="13477">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>lUogMapa2qBYHPEEfNaKtQC+gdZOGaEqXwEybDeAxic=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\axios.js" size="2558">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>HuTc5M6YIijymAqkVzpJZGSor9X4ZlkqRwALOuJc1Js=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\cancel\CanceledError.js" size="618">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>Inp/fWsfFNg1YEOOJWPBlQ4zmeSOwlGZKmntoA03DxU=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\cancel\CancelToken.js" size="2796">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>kzsZzDbgxKKdhfDmWyPThurUFCO+CBAWv4ARzTQx7sc=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\cancel\isCancel.js" size="99">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>xeyeJ/nZCsDdaqeSHCc8o+PZrsqKz5PFTF3YMFu2JPE=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\core\assertParamsAcyclic.js" size="1622">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>gbgS2R/cieC7KlpAue4pN76C+szDOIHFLayjMP6r/CY=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\core\Axios.js" size="11262">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>gNHV4H61X1ppfw5FyCl6QGe1PS0ctWKsKNPnZn5C4Sw=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\core\AxiosError.js" size="9283">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>pZdvgIxWB3FBaX0/O55ko7SThE1yBryfMa33pYRzOIs=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\core\AxiosHeaders.js" size="11187">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>Xm068lCA9cv8W/WVWnj9GIkH9Flls6M4AigL+Ecm0/4=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\core\buildFullPath.js" size="2899">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>VRXgBneLV9NWPOn0IGf3T/lfBloTgqtymHjBz7FOYGw=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\core\createMultipartBody.js" size="1408">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>aD2xmt0QEmEGHC+JgK/J0hUqG+sTI9AbHVaxq8ZY5fk=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\core\dispatchRequest.js" size="4218">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>8PGvsVWSPkBDxQkB5qoUDzEB5FKnK5Q/fp6LkCKY0zA=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\core\InterceptorManager.js" size="4546">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>nKUlLvHE6XnAN8RjMM3uQoqThGaW73KrLl9xTZHdMh8=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\core\mergeConfig.js" size="7871">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>C7eF2HWLnjrS1l7dJbxY/aYRKDHkPTqhjxnQbzXRC3Y=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\core\methodList.js" size="200">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>kFJsNT0WVTe8hql7ak930/rpcUD8Q/Kpqky+z0DGJjo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\core\setFormDataHeaders.js" size="907">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>zlBe/6RJl7rue6AMgncW8iSfnoY0OvRU3t0LCRxlk50=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\core\settle.js" size="846">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>gcs0VUi7Dt7SQiRDvmEzzvblVSFdGNCYCNAYOClyvYk=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\core\transformData.js" size="776">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>8f1yDmTlgTrKTTYqC6e3YcJDh2zhGqgKeMnhlf0zyqo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\defaults\index.js" size="4977">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>8TN6FuD6EdH0MYBPfjDM3ER31oB+pou+Ozra3aApCHQ=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\defaults\transitional.js" size="273">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>dsGpRpty4gwXDJZAm4wTptcPp0aPy6sEgXB+Gq/3VdA=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\env\classes\FormData.js" size="106">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>xNwlDl3PCzRGUmyD34bTFcbt+hKjjAzpy5rkdtqZD2g=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\env\data.js" size="32">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>ThDk3xbB4mPBFd6yREZ8NVAlAmKCP9p3z0ABBAjusD0=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\AxiosTransformStream.js" size="4129">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>zc1XKT+zxEf+sce+3rHRL1+aZa0lovHpL4QmqsO21Vg=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\AxiosURLSearchParams.js" size="1416">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>vn3Cq0gJYwtEvpcfXkBSC8VuvJGnWk12dAh73/G3Bm0=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\bind.js" size="444">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>mgS5NaErMcoQSto7aNSExTccdRu4Xc8YIVMJ9d6RiNI=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\buildURL.js" size="1819">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>l6QKwbsY/2N1bqyZ6rqUuxFQR6vdEPZzAO15N6WmztM=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\callbackify.js" size="417">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>p+I/zkiJcqomTO7QRwtuDs8LHf+rJPdixlx5E6PhfJ0=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\combineURLs.js" size="492">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>9K4rIh6O4w+plDKhQZ9KCcC7jv9BvOcdxCi6eH4YcX8=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\composeSignals.js" size="1644">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>3z27pETSK5kD+xc1AeaRxzDI/WwcbjIO6Rpfsr9nApc=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\cookies.js" size="2861">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>zRss+9cl18HR/VRO1YULkrYxOgbv8XkR/auc87F0g6Q=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\deprecatedMethod.js" size="777">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>DvmrvYMLsmByUHrD6znjLwaFCK/QBiK087Z/S59MPvQ=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\estimateDataURLDecodedBytes.js" size="5761">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>FcSH93rRubvtWownMtTC+JBPjMu+TsXxo72v6ES85cI=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\formDataToBlob.js" size="3627">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>3I62bnA4VFGUfG/mCzLsf3zbEGnZ0aM46eEiKVJ9aNU=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\formDataToJSON.js" size="4161">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>WRO4XXhnPLHSJ2+14LltcPFy7/sMk7Dp90EWi63e3II=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\formDataToStream.js" size="3100">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>3hS2waASUEmrp+S2UACIy7Q5VoMDK9W8AtfiazmPGiw=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\fromDataURI.js" size="2258">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>s0asq6i1LG8kN2sL81pyzlhN9H5h38VCQULdhHoxLPQ=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\Http2Sessions.js" size="2746">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>oQmwOfAIq7xiJni1mVfQmeGZNgeAHGTQBqATVfzyKpk=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\HttpStatusCode.js" size="2028">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>qiC0F51ax2AeoJyZRTQU0GLY5AjqFXIOdVh+MVvgX7I=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\isAbsoluteURL.js" size="617">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>CI1DKW8P+xLy6F1IN1xUSxc7o3Jjrmq8GmEG+7x21Gk=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\isAxiosError.js" size="369">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>w+bQlEQH46mXKVSucnAf1DKfCTV/M5MvWzWAIJeChVk=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\isURLSameOrigin.js" size="354">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>kk9LXvon7gALvYBaIT2IKnhVEdHY3Sj02Tq0onu6zQI=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\normalizeURLForProtocolCheck.js" size="473">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>aJF8XTxZbs7zrqDX723XbJ0PqCtqCNYSYdV1vugMxkI=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\null.js" size="56">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>sNW8uszFbkfNVRSj9sZq1p3tx9ejUDWUOXGrOoJywKw=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\parseHeaders.js" size="1592">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>vWwsX9HMgjFuy6hK4TnUGJRG9BnFQchoaZQnHSvlqPo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\parseProtocol.js" size="167">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>XxZrrC8frcb299PDpZZCu+OyTbNno8OpKnusVS2o6Io=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\progressEventReducer.js" size="1449">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>gNotSNL+7rCitIgknnlItRm+ghMZraLttM62HefS3cI=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\readBlob.js" size="323">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>AWnFTvMnGkgmEJp7kRQa/rYjclQOjJ798n+Zdz4EKUE=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\resolveConfig.js" size="4056">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>LJ4ToCavqn6kNxDgwBPmHOQ/iDT5sKutgO1O/86wxuQ=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\sanitizeHeaderValue.js" size="1589">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>FNiuePyGWz84Pby9/sbre+gyS95ViB9+epE/f+CRB2Q=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\shouldBypassProxy.js" size="14655">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>TTkgD+Lz7j5K3eSRKwmNA2rodf9xq+dqYbdHGwsXCXk=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\speedometer.js" size="1094">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>sYwXR2d7wVRF1EbvV2LkRSIsIMwpZARsQ1rEcdUhqao=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\spread.js" size="566">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>ajDFpU37BDAFVZFwMmNJp5XxJfMqOYuQiujYgvQiX2I=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\throttle.js" size="919">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>qwVuccKQeddnexURFmIljef9jhL0OS7IgIrsqJkM7Qc=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\toFormData.js" size="7732">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>sp6YQgbD2EHLt1ielbuavsyKvabO0Z3TSnTZ0lB8QvY=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\toURLEncodedForm.js" size="542">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>EZ7lYSkDk//kojRsjMudDYDxAF/q+out50FlZNhcgyY=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\trackStream.js" size="1764">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>551pzSF8KTGK2F3vNPRMaRDhbydsPy6pyPYyie4N1og=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\validator.js" size="3083">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>TdC02J3tQh3NfeSeM1sFdjTbXBldCKciQWVTxY8pnrg=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\helpers\ZlibHeaderTransformStream.js" size="688">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>17Ho022Rjh3624OzdY3LQBqJAL3gstGKayyc23L0lUc=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\platform\browser\classes\Blob.js" size="73">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>Pw+4xrMj7mwf6BSsswsIW7GEm25vcYwyrm+3vs9vh1g=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\platform\browser\classes\FormData.js" size="81">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>nlKA0n5+eOLjf4NUGBYaqyz7aRAaEhNU/YbSdx+/pRo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\platform\browser\classes\URLSearchParams.js" size="188">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>jkEHaaMpTAXq+IzLNQRZl9Atr3t3QhWP0FTG1zpijBg=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\platform\browser\index.js" size="310">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>W7VNQ6uP45qygPVlcWAIffiwP0Vqr7oxmNtkP/kEQLw=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\platform\common\utils.js" size="1603">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>t0Tu5X8Dko+96anIgT36AKD1t/iAOEDTStlElWEXSuM=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\platform\index.js" size="132">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>/1PXvqnpZP/fNIzVnr6THa+EMK2u+AcaPo8D/USsSaA=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\platform\node\classes\Buffer.js" size="158">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>e6d0RNU1URbIx4+fUgt51k8InwRDp5UVbjd4ukVs6BM=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\platform\node\classes\FormData.js" size="60">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>+A2N1a4WgJjw4Kuv9lKiHyUncEjUmPSwIH0ZgK/Qcnc=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\platform\node\classes\URLSearchParams.js" size="74">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>kCq0TGAu0n02CzGZS0aOblF7kFYIYr8ybjJgTxVXzYU=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\platform\node\index.js" size="837">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>cZemvSN4zsdIHDqWl8i/BCSYrkJ8ufAFZ6y0a42tNrM=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\lib\utils.js" size="33095">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>D4fo9HgjQUzmyxQSxAmYEwWVDoehVHAQF+JE5ZVoNG0=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\LICENSE" size="1084">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>gnYQWertrLM1aAOuqKFw2CmGCfkbFPwy7hv7QNaQGDw=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\axios\package.json" size="6661">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>Zfh+FCAXMjn0oC+xflJkH33IY1sXql4HYfXZaOqyMHc=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\body-parser\index.js" size="2681">
@@ -4392,42 +3465,6 @@
       <dsig:DigestValue>SlV+o3OQfkZDutuJ/yGz9Llp0gYxCG146rLgPQXC76Q=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\combined-stream\lib\combined_stream.js" size="4687">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>8+8fmIrEKS34KM6tCAuWoql73OGrj0T3Y0WCDFjOe1k=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\combined-stream\License" size="1085">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>R+uMqCx5gkZ3SUbRvg+aoI8CX6gyXO0JR67rTAX+VUc=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\combined-stream\package.json" size="640">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>dhreziFEMIGugY/g4Yhk1/oD84cHW4mvpsxd2YNW+vo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\combined-stream\yarn.lock" size="551">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>A3fjxPdQwfpiCpKJEjOQSIHJ1MSff70xMEru80wk16c=</dsig:DigestValue>
-    </hash>
-  </file>
   <file name="WhatsAppGateway\node_modules\content-disposition\index.js" size="10594">
     <hash>
       <dsig:Transforms>
@@ -4750,51 +3787,6 @@
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
       <dsig:DigestValue>+wfs+1k3+HV7ByH9r6b+v/ddPBWfbcjsDWrU4dG+fZw=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\delayed-stream\.npmignore" size="5">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>8sobtsfpB9Btr+Roflefznazfk6Tt2BQItpS5szCb9I=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\delayed-stream\lib\delayed_stream.js" size="2319">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>BfFHwk5Z4cU4MpcRtuSjifu/MhKQ/hds2hh1ApjXfHI=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\delayed-stream\License" size="1085">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>R+uMqCx5gkZ3SUbRvg+aoI8CX6gyXO0JR67rTAX+VUc=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\delayed-stream\Makefile" size="57">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>kOGuBHQIUYZJn+WlwdauMXJhdfpOGiFYyZFL5L/FuuY=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\delayed-stream\package.json" size="684">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>T1vYhu+9j+2mrATbasGqiy6N/BWVA7BlJmfhvIjv1Ms=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\depd\index.js" size="10932">
@@ -5463,69 +4455,6 @@
       <dsig:DigestValue>IscTSCN38kkvytHnyzPvR5z4wRUbDqLIw6SdINQ2mYg=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\es-set-tostringtag\.eslintrc" size="138">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>dOkCqG+CJfN+4iOAG79awR+dCjMKmwTIkJ7yEUf/pBI=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\es-set-tostringtag\.nycrc" size="139">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>mXeFxQsHc+Xhi/FVUPv1eCPGNP7+YjzTezyDaWQCrQo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\es-set-tostringtag\index.js" size="1213">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>ErU1G51iDveEI+Ib/V0CAmJ7Q6Cktb9G9zFaJ3J5H+8=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\es-set-tostringtag\LICENSE" size="1073">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>GjrrHxOYvWl9V8PFhfqt9Z2CWspuMWLNfuty/3brJGY=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\es-set-tostringtag\package.json" size="2193">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>yVBpQsnvRyKGr/B5u2W38+3KzLx/WfrJ9Bl4e1cAhuU=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\es-set-tostringtag\test\index.js" size="2235">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>4jKjC/Pnqjftncs+orISSDUPZk0n/KCmZdh1WW50894=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\es-set-tostringtag\tsconfig.json" size="116">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>Y0buTAIPNBOHWIR53YN0CmWrkCpGK4xrO4v1HwMsZ5U=</dsig:DigestValue>
-    </hash>
-  </file>
   <file name="WhatsAppGateway\node_modules\etag\index.js" size="2479">
     <hash>
       <dsig:Transforms>
@@ -5551,6 +4480,78 @@
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
       <dsig:DigestValue>g2uaXdHGr2OPRgLoPiVoJ3+asfRX2wuV2UnCpN2wRio=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\eventemitter3\dist\eventemitter3.esm.js" size="10261">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>SzkH0lf8CUwT7PBvS8HOtq8ZjxjvAhkUkPVVNGM5m4g=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\eventemitter3\dist\eventemitter3.esm.min.js" size="2985">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>LXtstHBMMlwu2y+mzy5/ICwbkEsscPxt59JshrROpzc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\eventemitter3\dist\eventemitter3.umd.js" size="10863">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>n1NDAd5gLiCUyG8L+MfePjytlQJglXHxms2FTOMbDqo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\eventemitter3\dist\eventemitter3.umd.min.js" size="3190">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>UVlK5lBCfCoWbDmQYvv0p+4GQxm1ZGmkP5C/l+uggfE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\eventemitter3\index.js" size="9141">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>FWDyUd5dKNLBX/BwIV0sXA+gbxqS6NZSK77jfgbSprU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\eventemitter3\index.mjs" size="91">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>gtFcjABY5XlaXBlUDQcTQW/2Xt1P1qqPee4fta3njNU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\eventemitter3\LICENSE" size="1082">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>OuzBKxyyiDK19lq2QpHellaMPyNqdNZGKBtEkfe8rb8=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\eventemitter3\package.json" size="1454">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Ddm8Mqd76COPrUHViqWyTM3+552Lz0y+6F8W49FcFlg=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\express\index.js" size="224">
@@ -5974,105 +4975,6 @@
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
       <dsig:DigestValue>GblibRkK6X7LxHhD/1eBxGK2rPyjWiZS3M3tfQRtzlM=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\follow-redirects\debug.js" size="315">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>jb9+cakpK+GA40aaa3oWQXHTw53seeXbxKocnwlQn68=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\follow-redirects\http.js" size="37">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>dUwAeMV2Jdt7VbTD+zD/XCB/xJKEpQInQugdDFlUA8U=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\follow-redirects\https.js" size="38">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>eijjI//ZEJTgg6iVT+Ang5wG2UhgPX8nGe0XxEaIUnI=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\follow-redirects\index.js" size="21561">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>n2lBMsXAmpTWBUuD91Rg5F68yDah4BPG5jm4lh01IWM=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\follow-redirects\LICENSE" size="1136">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>v6ilS7lSzNp58PGIlyHRCPW2Bbq7srijcF/7UvQTLrc=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\follow-redirects\package.json" size="1289">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>bY3hDP86++dMeTOlQkoiaZ67lSinkq4CEvi9+D7Shm4=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\form-data\lib\browser.js" size="117">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>KYHllN1I2PSOeq0z1kxaJ9WyCmrfeLDh7+9wbdGJY28=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\form-data\lib\form_data.js" size="15086">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>xjyZ4Q4sP0b6mQeH19xKT2XqkCEcQi4ZYm/ss9dnxB0=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\form-data\lib\populate.js" size="232">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>PFZuvi5So2QSCmZabnxxMKfEdQPWGzbHR5i1TZQURn8=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\form-data\License" size="1118">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>5beA1PONHTMo4+UxhsTmLT+hSepvK6zV3lrQwwrIU0M=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\form-data\package.json" size="3009">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>1SIshj2XXd77PsLAEtPDq5L1Hvjz9cMIDe4Cx50hdmU=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\forwarded\index.js" size="1578">
@@ -6687,114 +5589,6 @@
       <dsig:DigestValue>ubGcJUNEqub+yQhuEJBA+aEzacDQYcmgGOmybf6Uocg=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\has-tostringtag\.eslintrc" size="43">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>BpQFAZX8aUxYRrCipmtDesd12piPCnecVfuJJZf39kE=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\has-tostringtag\.github\FUNDING.yml" size="586">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>WvL8ijRmVUJlnUzhUg9d8gVK/8N1TtxJAB5l0MIA4uU=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\has-tostringtag\.nycrc" size="216">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>lINm/qO0I6RjZjJtC7LlSwir0c8LJDZ4umYldAxA2lo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\has-tostringtag\index.js" size="196">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>FOGS1MFbD8BCYpslvJw/B6ryO5N+pGeF9eKIoaD5vrk=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\has-tostringtag\LICENSE" size="1067">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>4lYOAC4TKBV4x1yFAGHZJVwz0W1zKTnowttkwlBmQvo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\has-tostringtag\package.json" size="2838">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>MKt3PFICGmuADqSPJRq+6x9uN4MA+BkgTfuzjW5D860=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\has-tostringtag\shams.js" size="189">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>5eC3u8o1+lkRSHNh2ivAC4gNYhFL5vO+h6h2pZA3Ags=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\has-tostringtag\test\index.js" size="679">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>hwsFOUp6wtqjc/UNtNbgeCWHRy90QtFc3KQqLX0u++s=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\has-tostringtag\test\shams\core-js.js" size="935">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>jvbMrk3dW41vkYxmo6NYeTsU39Pw9C/R0wXbkumuxOM=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\has-tostringtag\test\shams\get-own-property-symbols.js" size="828">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>+Vnbd83COooHEVinbaQ/5fDal/C4Ox2/h/pAJKd8chk=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\has-tostringtag\test\tests.js" size="532">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>q07gaagz5esvi/WPcijFqP3FTLo3CWsU6m5oVE54ddI=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\has-tostringtag\tsconfig.json" size="3611">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>t3L8DoX+N0uzIwLNvAjIhU1qZ5vPf097jaKAmOKXlSE=</dsig:DigestValue>
-    </hash>
-  </file>
   <file name="WhatsAppGateway\node_modules\hookified\dist\browser\index.global.js" size="22950">
     <hash>
       <dsig:Transforms>
@@ -6883,114 +5677,6 @@
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
       <dsig:DigestValue>3aiCc4EOyeYkvwjUgVy2qkAHE1v5jOEXBtLhsvKmaQo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\https-proxy-agent\dist\agent.js" size="7841">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>zfVgF3Ylbe4DGhJ1GGxAlXjdulqkQeZsC+p4X4HhheY=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\https-proxy-agent\dist\index.js" size="579">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>fxjhh6kr82kbFyhSOtWGPwis5NJVmVNeFHHx+B6Q8s0=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\https-proxy-agent\dist\parse-proxy-response.js" size="2460">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>JMFze3PbTBCaTLGEynaLToX2zGz8x07Tg2OIqZWz5Vc=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\https-proxy-agent\node_modules\debug\LICENSE" size="1139">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>OmHGyWyvXB2bYj+5sEyCK3g9/LeKp+ScdqP2Q+btf5U=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\https-proxy-agent\node_modules\debug\package.json" size="1479">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>6o4z1j/l86TDZgm2w9+OLvH4uLovw6Lh5TyycpHzhK8=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\https-proxy-agent\node_modules\debug\src\browser.js" size="6103">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>GZIGcfWQL2StjqEXZ/pQ6p16ca4Lff97pWk8AHWvx2M=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\https-proxy-agent\node_modules\debug\src\common.js" size="6915">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>2+g9K7WDfzxNf+U3uABMWFmHJw7O7VsGuOB43rCuIUo=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\https-proxy-agent\node_modules\debug\src\index.js" size="314">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>qhJ/8XUrfZx0FcXHu2mU2apyK4G8vKtL1IMWsBPSO/M=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\https-proxy-agent\node_modules\debug\src\node.js" size="4728">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>17JtfJL46neUt3zhHzwRzRjJCE33w1fjxwJTRPooqsY=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\https-proxy-agent\node_modules\ms\index.js" size="3024">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>5fC2qUapsrNWooVXcoQQcX31TqL1me22GfmDnfa3sOk=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\https-proxy-agent\node_modules\ms\package.json" size="732">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>GmtNlzl5DAuUq5bIzAUH4oHBZMMR/0+/Xlf7jSYpC0A=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\https-proxy-agent\package.json" size="1405">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>1B2RJ8vtQ9+OLUBL+vQTYZQqiv64LrV8z4UV4E6zPR0=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\iconv-lite\encodings\dbcs-codec.js" size="21415">
@@ -7603,6 +6289,321 @@
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
       <dsig:DigestValue>gAWjSR232S82rGY2mGFYn5xHEj06fHHmQ/wsBhaM1Fo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\browser\diagnostics-channel.js" size="267">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>NCohTiyMehEseADkavYUWv6dR1xcQpRTQRpoY1OPOoo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\browser\index.js" size="67920">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>PWKQzyIDtOpx7n5n8NqA8PV5peqpDnK+t3YxgcEPm5s=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\browser\index.min.js" size="20223">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ZCrx1seVDlS1sDcmuzVfvDIhtb+zZOhU7coMD0VJWVY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\browser\perf.js" size="289">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>QIZvVZeUJxOtDb5NfwvdSNYbEZKw1yBhKzloxLUKSwc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\diagnostics-channel.js" size="264">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>LKS+xAVqiP8i6A46SMEa8VPnW2123zHemNGdjQmsNAc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\index.js" size="67920">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>PWKQzyIDtOpx7n5n8NqA8PV5peqpDnK+t3YxgcEPm5s=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\index.min.js" size="20223">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ZCrx1seVDlS1sDcmuzVfvDIhtb+zZOhU7coMD0VJWVY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\node\diagnostics-channel.js" size="526">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>kLYN0Hr7eFnr1pY6BlqlVkXsrg1mjD27tsmGvH1ITWE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\node\index.js" size="67920">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>PWKQzyIDtOpx7n5n8NqA8PV5peqpDnK+t3YxgcEPm5s=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\node\index.min.js" size="20304">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>r2dzrzU2+19e4zmQm/KR/WGiPAG7IijXMfHJfqvOwUo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\node\perf.js" size="289">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>QIZvVZeUJxOtDb5NfwvdSNYbEZKw1yBhKzloxLUKSwc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\package.json" size="25">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>gAWjSR232S82rGY2mGFYn5xHEj06fHHmQ/wsBhaM1Fo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\perf.js" size="289">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>QIZvVZeUJxOtDb5NfwvdSNYbEZKw1yBhKzloxLUKSwc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\react-native\diagnostics-channel.js" size="272">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>+brUG2A1T41glkaS9q12/Ec1kGL7mukW5BgT34x8WNQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\react-native\index.js" size="67920">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>PWKQzyIDtOpx7n5n8NqA8PV5peqpDnK+t3YxgcEPm5s=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\react-native\index.min.js" size="20223">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ZCrx1seVDlS1sDcmuzVfvDIhtb+zZOhU7coMD0VJWVY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\commonjs\react-native\perf.js" size="289">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>QIZvVZeUJxOtDb5NfwvdSNYbEZKw1yBhKzloxLUKSwc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\browser\diagnostics-channel.js" size="156">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>f1j0b7BMt9VWkaDRiiKiRQPq62/21kMOjFOzSGPkoKQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\browser\index.js" size="67226">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ZvyEchn7p1CF/V8yh8KjbGWaWVFgODdxXofYk6gEPuE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\browser\index.min.js" size="19648">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>8u2kr5vmOjVsPK/ntk4Kgv9aSBIsvLbQWL1gzkpr77M=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\browser\perf.js" size="187">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>f7c3CShfq2ym1QV7OoWssZt598bb+zj0IMxry/xMuHE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\diagnostics-channel.js" size="759">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>QuhP61HUm+uHy0HSHpZo+9ZcDeCdkW9ffw/Sv2MBJYQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\index.js" size="67226">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ZvyEchn7p1CF/V8yh8KjbGWaWVFgODdxXofYk6gEPuE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\index.min.js" size="19773">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>FMFm4A1gScg83kTGSZ31TwBbd33zCDV4hmadMbIqY0s=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\node\diagnostics-channel.js" size="347">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>oefZA7xWDr3FWyAUJBxStb7R+cuJFVIQyXh+ia+All4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\node\index.js" size="67226">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ZvyEchn7p1CF/V8yh8KjbGWaWVFgODdxXofYk6gEPuE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\node\index.min.js" size="19731">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>sJsI1NDXILrrg3n9i3ZItvFsEqj1xdLb183zIALXGio=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\node\perf.js" size="187">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>f7c3CShfq2ym1QV7OoWssZt598bb+zj0IMxry/xMuHE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\package.json" size="23">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>PKnUr9IUJQh88xiTuPn2PIGwuECNteNDynbl+Komq5o=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\perf.js" size="187">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>f7c3CShfq2ym1QV7OoWssZt598bb+zj0IMxry/xMuHE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\react-native\diagnostics-channel.js" size="161">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>UQO8AnsXx0VFVbhU7i92qd54pzqSk1ZFyKoNm3NsSqo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\react-native\index.js" size="67226">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>ZvyEchn7p1CF/V8yh8KjbGWaWVFgODdxXofYk6gEPuE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\react-native\index.min.js" size="19648">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>8u2kr5vmOjVsPK/ntk4Kgv9aSBIsvLbQWL1gzkpr77M=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\dist\esm\react-native\perf.js" size="187">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>f7c3CShfq2ym1QV7OoWssZt598bb+zj0IMxry/xMuHE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\lru-cache\package.json" size="5469">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>PF+IhGj5KcnpI9SEedDX+tjp/pYGXgZOkD5eTYQUDhg=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\math-intrinsics\.eslintrc" size="229">
@@ -11691,6 +10692,69 @@
       <dsig:DigestValue>Hz++caUcA0cKgwRO+y99/MpId/IvHVT52VIIHLKPvt8=</dsig:DigestValue>
     </hash>
   </file>
+  <file name="WhatsAppGateway\node_modules\p-queue\dist\index.js" size="31837">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>0wuxi2CpJI4IMMoyDt0OyRmHvxEyiZ5J8ufcQ2sCg4o=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\p-queue\dist\lower-bound.js" size="560">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>a1UvBW6+VsxR2gIsf+/KCKwP2CuZrj6ZYfRgFyECF0I=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\p-queue\dist\options.js" size="11">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>jmCbtxwguFjHfw6fkLsTGduEd7E/n5ZfGh4YUkv1CIE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\p-queue\dist\priority-queue.js" size="3592">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Qk8XtvHVU4Vkr4Jc/3xohDbk0EnpAWlNJcLy+sFcL4g=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\p-queue\dist\queue.js" size="11">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>jmCbtxwguFjHfw6fkLsTGduEd7E/n5ZfGh4YUkv1CIE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\p-queue\license" size="1117">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>XJMtiCVrSrlY9kqFb6SOi9H1W8HZa4FJxlaJ4MYXidM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\p-queue\package.json" size="1804">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Q4oLflbFp2FyCJHT6fN6Y8Awsgg8zXDfeRb5U7emzAE=</dsig:DigestValue>
+    </hash>
+  </file>
   <file name="WhatsAppGateway\node_modules\process-warning\.gitattributes" size="80">
     <hash>
       <dsig:Transforms>
@@ -12474,40 +11538,31 @@
       <dsig:DigestValue>suMFyoF65OiwiOB/OMXfHXrXeqNHOAnkw3qaHINgAiU=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\proxy-from-env\index.cjs" size="3195">
+  <file name="WhatsAppGateway\node_modules\p-timeout\index.js" size="2608">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>7YH1xK2kwEsvigAPJt7725ZOZYu6LyQWBI5TnHI4Byk=</dsig:DigestValue>
+      <dsig:DigestValue>9MutccdWxz5jxa2LmMYJVUmLSoKky2PdgY2ROeKCMqY=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\proxy-from-env\index.js" size="3160">
+  <file name="WhatsAppGateway\node_modules\p-timeout\license" size="1117">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>QkWbrY+TgaELA3pd48tn12ElH0LgMF4yR0qUu3oU2mw=</dsig:DigestValue>
+      <dsig:DigestValue>XJMtiCVrSrlY9kqFb6SOi9H1W8HZa4FJxlaJ4MYXidM=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\node_modules\proxy-from-env\LICENSE" size="1087">
+  <file name="WhatsAppGateway\node_modules\p-timeout\package.json" size="943">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>9Vgo30uHUsSOdlqAZGW3ahA+PLNjN5xWmxWh3yui154=</dsig:DigestValue>
-    </hash>
-  </file>
-  <file name="WhatsAppGateway\node_modules\proxy-from-env\package.json" size="1263">
-    <hash>
-      <dsig:Transforms>
-        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
-      </dsig:Transforms>
-      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>0B5z8L+G4ZLn6rf/P2+eEoRpXsxxOs4i2YL5o1yb5FE=</dsig:DigestValue>
+      <dsig:DigestValue>SBQbDerD0D0lwF82yWrTRpkZqv0W5yJWq1v7glYt//Q=</dsig:DigestValue>
     </hash>
   </file>
   <file name="WhatsAppGateway\node_modules\p-try\index.js" size="211">
@@ -16254,6 +15309,24 @@
       <dsig:DigestValue>c+2u6WTVJxF6n2nWNg++bOxTSr2RJ3lL4Bpq9YoTnao=</dsig:DigestValue>
     </hash>
   </file>
+  <file name="WhatsAppGateway\node_modules\whatsapp-rust-bridge\dist\index.js" size="2018341">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>E1hsXVWLemg/GqVnja34y+ZkGC+8Y2CNKUyaXHN44gY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="WhatsAppGateway\node_modules\whatsapp-rust-bridge\package.json" size="1755">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>3WAmFnhmwMXMagCJ6Ynb/Co+pue2+nc4UBC6ZOuf+o8=</dsig:DigestValue>
+    </hash>
+  </file>
   <file name="WhatsAppGateway\node_modules\which-module\index.js" size="248">
     <hash>
       <dsig:Transforms>
@@ -16956,22 +16029,22 @@
       <dsig:DigestValue>Lecemh/z5bznkfXj3mbhrYb08UPYw85Puq16YV5cXnA=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\package.json" size="352">
+  <file name="WhatsAppGateway\package.json" size="357">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>IjvPtGELYFvIoyHurKaY1HtwTdaUIBSo187ciTiincE=</dsig:DigestValue>
+      <dsig:DigestValue>o8CIK+ViWcf3tayVCesUuu/6lwb6ccbDa2ePfu5nH5U=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="WhatsAppGateway\server.js" size="7135">
+  <file name="WhatsAppGateway\server.js" size="9779">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>N0WOfKhh3rRHSL5BHX0mi4yrFOEAsb10ZW7786QLYgw=</dsig:DigestValue>
+      <dsig:DigestValue>CdDx8Y1FkmPwxY9p85hbFNZ5vhcRH69uKo6Xzt9NCUs=</dsig:DigestValue>
     </hash>
   </file>
-<publisherIdentity name="CN=MIXERPC\Mixer" issuerKeyHash="74c7742ebd3c71e8476465f49671d997ad1473bb" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>5oAccPS26IdoPXDnmbnqVCjxibudF0J0nh2oJd5Ucbo=</DigestValue></Reference></SignedInfo><SignatureValue>JsfKwg0jZ4f8WKm6hRm0CiSvmHo/UvFxk/SwiIMEdlpqMI9cgg3T9LBGimABwwmv2xvUdjE0pchQvWya6BRFNfIZo3C2GarG++oLv9iESvacSyoOtgxIkNDSDtpiK9q1ZP6uyNDjtqqpbTec70kSFteZkSlDEGTWN1RGb6xxsDo=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>yD6eqqITZvx8e2hcyvK7aZZbwYwKOzo/BPffD08f6fezY0r6fglGhPzID+dpPe70MQ0KQ5LyY3TV4o511uve0qVFTQpry3bJ908BhnJt4L8E8BUVCta0fuosbN7jj9WTkfRvV2Kg/4KjWN00MfdefEOd2FOMkW5uCl4gBmdKE20=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="ba7154de25a81d9e7442179dbb89f12854eab999e7703d6887e8b6f4701c80e6" Description="" Url=""><as:assemblyIdentity name="FactuCont.exe" version="1.0.0.0" publicKeyToken="43c5f697f9d8129a" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=MIXERPC\Mixer</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>fKQTW44hoQusUF7pZfBMfSf6MiX8NpMKMRB27X8e9qk=</DigestValue></Reference></SignedInfo><SignatureValue>mNCvopLfcarcwRPSBqdEp0lj1r33Xp5dpVwthmk3dBoPQdxikr3ZmhMkJtKhmNYG+w+X3JFKlpx8q9LL2VSc73obhDFlfPTErEDDIW3NyAyHhnZG2+6zKZwLIS0+9HiEWgAM1Cbaey7xBpYPvtEh4WtBIM8zi0H/0R01EhOuoqw=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>yD6eqqITZvx8e2hcyvK7aZZbwYwKOzo/BPffD08f6fezY0r6fglGhPzID+dpPe70MQ0KQ5LyY3TV4o511uve0qVFTQpry3bJ908BhnJt4L8E8BUVCta0fuosbN7jj9WTkfRvV2Kg/4KjWN00MfdefEOd2FOMkW5uCl4gBmdKE20=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIBzTCCATagAwIBAgIQaPmQ/KYq3YxPyRJZcwFeFDANBgkqhkiG9w0BAQsFADAlMSMwIQYDVQQDHhoATQBJAFgARQBSAFAAQwBcAE0AaQB4AGUAcjAeFw0yNjEwMTAwMTU1NDZaFw0yNzEwMTAwNzU1NDZaMCUxIzAhBgNVBAMeGgBNAEkAWABFAFIAUABDAFwATQBpAHgAZQByMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDIPp6qohNm/Hx7aFzK8rtpllvBjAo7Oj8E998PTx/p97NjSvp+CUaE/MgP52k97vQxDQpDkvJjdNXijnXW697SpUVNCmvLdsn3TwGGcm3gvwTwFRUK1rR+6ixs3uOP1ZOR9G9XYqD/gqNY3TQx9158Q53YU4yRbm4KXiAGZ0oTbQIDAQABMA0GCSqGSIb3DQEBCwUAA4GBABbHcB88WyVC5ZIEF30CYTNQzU3GjtjI6KaZajniovoiKDuJrWvA0JOMQePSNfF7pTUiODtQm+OMftRZksbgG033F8o6K7DbAVNFnWu1QcATElHHk6jOzAREmOofgO46z5f+rwqu1R9Yhe8J6GuP/puH0VJzzGpG/r7gPOHiNOj/</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
+<publisherIdentity name="CN=MIXERPC\Mixer" issuerKeyHash="74c7742ebd3c71e8476465f49671d997ad1473bb" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>pv1qGz+Er+Wa/zo3sGG94v0RmQQWzcpK2Tx147EZH8E=</DigestValue></Reference></SignedInfo><SignatureValue>xkbENFRiEapnuMDR+SaQgC04Pxt+Tu3c+OQhYgA2Mq2cMMqtHBLZCvNXZRxd7TK0QHBzKVvMcXD+h5T2lkenE4uh0hQmRo9Qh9bmB6SxYISuN+cRjYL0gQvLHwPyUd2snVHr+3Fyrm+du7uI2ULKfX1tRzzcz7jzoFoFNG3WJuY=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>yD6eqqITZvx8e2hcyvK7aZZbwYwKOzo/BPffD08f6fezY0r6fglGhPzID+dpPe70MQ0KQ5LyY3TV4o511uve0qVFTQpry3bJ908BhnJt4L8E8BUVCta0fuosbN7jj9WTkfRvV2Kg/4KjWN00MfdefEOd2FOMkW5uCl4gBmdKE20=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="c11f19b1e3753cd94acacd16049911fde2bd61b0373aff9ae5af843f1b6afda6" Description="" Url=""><as:assemblyIdentity name="FactuCont.exe" version="1.0.0.0" publicKeyToken="43c5f697f9d8129a" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=MIXERPC\Mixer</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>iq6n4qIJlHTTQmLERx8eFyjbwrdAycSiXpWuliU0+K0=</DigestValue></Reference></SignedInfo><SignatureValue>D6A8P/9uz48YlyRL7xqSZd5TpadFlDwCko5HOFKgu1ejoP7q9ellx4+mIPPp3rkaOrXpisLubZWQSoSbGZlGrBWXyNzFhgwbRY6I0XI2A2E8aC1S6JzidIrSKtA6a/1c2LOtnVxOICNaQNecfYhxa2ZnUmVAoi2Mlc/Mp+MXbmE=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>yD6eqqITZvx8e2hcyvK7aZZbwYwKOzo/BPffD08f6fezY0r6fglGhPzID+dpPe70MQ0KQ5LyY3TV4o511uve0qVFTQpry3bJ908BhnJt4L8E8BUVCta0fuosbN7jj9WTkfRvV2Kg/4KjWN00MfdefEOd2FOMkW5uCl4gBmdKE20=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIBzTCCATagAwIBAgIQaPmQ/KYq3YxPyRJZcwFeFDANBgkqhkiG9w0BAQsFADAlMSMwIQYDVQQDHhoATQBJAFgARQBSAFAAQwBcAE0AaQB4AGUAcjAeFw0yNjEwMTAwMTU1NDZaFw0yNzEwMTAwNzU1NDZaMCUxIzAhBgNVBAMeGgBNAEkAWABFAFIAUABDAFwATQBpAHgAZQByMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDIPp6qohNm/Hx7aFzK8rtpllvBjAo7Oj8E998PTx/p97NjSvp+CUaE/MgP52k97vQxDQpDkvJjdNXijnXW697SpUVNCmvLdsn3TwGGcm3gvwTwFRUK1rR+6ixs3uOP1ZOR9G9XYqD/gqNY3TQx9158Q53YU4yRbm4KXiAGZ0oTbQIDAQABMA0GCSqGSIb3DQEBCwUAA4GBABbHcB88WyVC5ZIEF30CYTNQzU3GjtjI6KaZajniovoiKDuJrWvA0JOMQePSNfF7pTUiODtQm+OMftRZksbgG033F8o6K7DbAVNFnWu1QcATElHHk6jOzAREmOofgO46z5f+rwqu1R9Yhe8J6GuP/puH0VJzzGpG/r7gPOHiNOj/</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>

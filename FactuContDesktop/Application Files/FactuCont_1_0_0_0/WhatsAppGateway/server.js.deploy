@@ -10,7 +10,9 @@ const {
   default: makeWASocket,
   useMultiFileAuthState,
   fetchLatestBaileysVersion,
-  DisconnectReason
+  fetchLatestWaWebVersion,
+  DisconnectReason,
+  Browsers
 } = require('@whiskeysockets/baileys');
 
 const PORT = Number(process.env.FACTUCONT_WHATSAPP_PORT || 21465);
@@ -32,11 +34,53 @@ let conectado = false;
 let ultimoError = '';
 let iniciando = false;
 let temporizadorReconexion = null;
+let temporizadorInicio = null;
 let nombreCuenta = '';
 let conectadoDesde = null;
 
+const LOG_FILE = path.join(SESSION_DIR, 'gateway.log');
+const LOG_MAXIMO = 1024 * 1024;
+
+/** Escribe en consola y en el archivo de log, con rotación simple. */
 function log(mensaje) {
-  console.log(`[${new Date().toISOString()}] ${mensaje}`);
+  const linea = `[${new Date().toISOString()}] ${mensaje}`;
+  console.log(linea);
+  try {
+    if (fs.existsSync(LOG_FILE) && fs.statSync(LOG_FILE).size > LOG_MAXIMO) {
+      fs.renameSync(LOG_FILE, `${LOG_FILE}.1`);
+    }
+    fs.appendFileSync(LOG_FILE, `${linea}${os.EOL}`);
+  } catch (e) {
+    // El log no debe tumbar el servicio.
+  }
+}
+
+/** Espera una promesa como máximo los milisegundos indicados. */
+function conTiempo(promesa, ms, descripcion) {
+  let temporizador = null;
+  return Promise.race([
+    promesa,
+    new Promise((_, rechazar) => {
+      temporizador = setTimeout(() => {
+        rechazar(new Error(`${descripcion} no respondió en ${ms / 1000} s.`));
+      }, ms);
+    })
+  ]).finally(() => {
+    if (temporizador) clearTimeout(temporizador);
+  });
+}
+
+/** Si en 30 s no hay QR ni conexión, deja de decir "iniciando" y reintenta. */
+function vigilarInicio() {
+  if (temporizadorInicio) clearTimeout(temporizadorInicio);
+  temporizadorInicio = setTimeout(() => {
+    temporizadorInicio = null;
+    if (!conectado && !qrDataUrl) {
+      ultimoError = 'El servicio no generó el código QR. Use "Generar QR nuevo" o reinicie el servicio.';
+      estado = 'desconectado';
+      log(ultimoError);
+    }
+  }, 30000);
 }
 
 function programarReconexion() {
@@ -47,21 +91,35 @@ function programarReconexion() {
   }, 3000);
 }
 
+process.on('uncaughtException', (e) => log(`Error no controlado: ${e.message}`));
+process.on('unhandledRejection', (e) => log(`Promesa rechazada: ${e && e.message ? e.message : e}`));
+
 async function iniciar() {
   if (iniciando) return;
   iniciando = true;
   estado = 'iniciando';
   ultimoError = '';
+  vigilarInicio();
 
   try {
     const { state, saveCreds } = await useMultiFileAuthState(SESSION_DIR);
 
     let version = undefined;
     try {
-      const info = await fetchLatestBaileysVersion();
+      // La versión de la web de WhatsApp es la que acepta el servidor; la de Baileys
+      // suele quedar atrasada y provoca el cierre 405 sin generar QR.
+      const info = await conTiempo(fetchLatestWaWebVersion(), 10000, 'La consulta de versión de WhatsApp');
       version = info.version;
+      log(`Versión de WhatsApp Web: ${version ? version.join('.') : 'no informada'}.`);
     } catch (e) {
-      log(`No se pudo consultar la versión de WhatsApp: ${e.message}`);
+      log(`No se pudo consultar la versión de WhatsApp Web: ${e.message}`);
+      try {
+        const info = await conTiempo(fetchLatestBaileysVersion(), 8000, 'La consulta de versión de Baileys');
+        version = info.version;
+        log(`Versión de Baileys: ${version ? version.join('.') : 'no informada'}.`);
+      } catch (e2) {
+        log(`Se usará la versión por defecto de Baileys: ${e2.message}`);
+      }
     }
 
     socket = makeWASocket({
@@ -71,7 +129,7 @@ async function iniciar() {
       logger: pino({ level: 'silent' }),
       markOnlineOnConnect: false,
       syncFullHistory: false,
-      browser: ['FactuCont', 'Chrome', '1.0.0']
+      browser: Browsers.ubuntu('Chrome'),
     });
 
     socket.ev.on('creds.update', saveCreds);
@@ -85,6 +143,7 @@ async function iniciar() {
           estado = 'esperando_qr';
           conectado = false;
           ultimoError = '';
+          if (temporizadorInicio) { clearTimeout(temporizadorInicio); temporizadorInicio = null; }
           log('QR generado; esperando vinculación.');
         }
 
@@ -93,6 +152,7 @@ async function iniciar() {
           estado = 'conectado';
           qrDataUrl = null;
           ultimoError = '';
+          if (temporizadorInicio) { clearTimeout(temporizadorInicio); temporizadorInicio = null; }
           nombreCuenta = socket.user ? (socket.user.name || socket.user.verifiedName || '') : '';
           conectadoDesde = new Date().toISOString();
           log(`WhatsApp conectado como ${socket.user && socket.user.id ? socket.user.id : 'sesión activa'}.`);
@@ -109,7 +169,7 @@ async function iniciar() {
             : undefined;
 
           if (codigo === DisconnectReason.loggedOut) {
-            ultimoError = 'La sesión de WhatsApp se cerró. Vuelva a vincular el teléfono.';
+            ultimoError = 'La sesión de WhatsApp se cerró. Use "Generar QR nuevo" para vincular el teléfono.';
             log(ultimoError);
           } else {
             ultimoError = 'Conexión perdida. Reintentando...';
@@ -257,7 +317,13 @@ app.post('/cerrar-sesion', async (req, res) => {
   }
 });
 
-app.listen(PORT, '127.0.0.1', () => {
+const servidor = app.listen(PORT, '127.0.0.1', () => {
   log(`Gateway de WhatsApp escuchando en 127.0.0.1:${PORT}.`);
+  log(`Sesión: ${SESSION_DIR}.`);
   iniciar();
+});
+
+servidor.on('error', (e) => {
+  log(`No se pudo escuchar en 127.0.0.1:${PORT}: ${e.message}`);
+  process.exit(1);
 });
