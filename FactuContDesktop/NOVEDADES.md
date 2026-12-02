@@ -3,6 +3,25 @@
 Cada publicación agrega una sección al inicio. La aplicación muestra las versiones
 posteriores a la instalada cuando el usuario pulsa **Buscar actualizaciones**.
 
+## 1.0.0.3 — 01/12/2026
+- El PDF se genera con **MigraDoc + PDFsharp** (licencia MIT), la misma tecnología que usa
+  ContaPlus, con tipografías del sistema. Ya no depende de la fuente Lato ni de archivos de
+  fuentes empaquetados, así que funciona en cualquier equipo con Windows.
+- El paquete de la aplicación baja unos **12 MB** (se retiran QuestPDF, `questpdf_skia` y `questpdf_qpdf`).
+- **El código QR vuelve a salir** en el PDF (antes aparecía el texto «Image has no valid type»).
+- **El total es el precio por la cantidad**: si vende un producto de 65.00, el comprobante
+  totaliza 65.00 exactos (antes quedaba 64.99 por el redondeo del valor unitario). El PDF
+  muestra V.UNIT y P.UNIT en A4.
+- Al regenerar el PDF de una **boleta** desde el historial ahora dice «BOLETA ELECTRÓNICA»
+  (antes decía factura).
+- **Carga masiva**: en la plantilla basta `item_precio_unitario`; el total de la línea es
+  precio × cantidad y el valor unitario se calcula solo. Si se llenan los dos, manda el precio.
+- El IGV se toma de la **configuración de la empresa** (18 %, 10,5 % o sin IGV en el RUS),
+  también en la carga masiva y en la importación de productos. En el RUS las líneas se
+  emiten como exoneradas.
+- Pruebas nuevas del PDF: tamaño de página A4 y ticket, texto del comprobante, cronograma
+  de pagos, logo inexistente, comprobantes de muchas líneas, QR, importes y fuente incrustada.
+
 ## 1.0.0.2 — 01/12/2026
 - Corregido el error "The text uses font families that are not available: Lato" al generar el
   PDF. QuestPDF 2026.9 ya no usa las fuentes del sistema por defecto y el archivo de la fuente
