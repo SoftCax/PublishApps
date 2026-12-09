@@ -3,6 +3,22 @@
 Cada publicación agrega una sección al inicio. La aplicación muestra las versiones
 posteriores a la instalada cuando el usuario pulsa **Buscar actualizaciones**.
 
+## 1.0.0.4 — 08/12/2026
+- **La numeración de prueba ya no se mezcla con la de producción.** Cada empresa guarda
+  series y correlativos independientes para Producción (F001/B001…) y para Prueba
+  (F999/B999/FC99/BC99…).
+- En la ficha de la empresa, al marcar **Prueba** o **Producción** se muestran y editan las
+  series de ese ambiente; cambiar de ambiente no altera las del otro.
+- La emisión individual, la emisión masiva, las notas de crédito/débito, las
+  retenciones/percepciones y la plantilla de carga masiva usan la serie y el correlativo
+  del ambiente activo.
+- El historial muestra la columna **Ambiente**, lo indica en el detalle y lo incluye al
+  exportar a Excel. Los comprobantes anteriores quedan marcados como Producción.
+- WhatsApp: al iniciar el gateway se cierran los procesos antiguos que dejaban el puerto
+  21465 ocupado; si ya hay un gateway de FactuCont en marcha se reutiliza, y el error
+  muestra el detalle del registro. El gateway se apaga solo cuando la aplicación se cierra.
+- Pruebas nuevas de numeración por ambiente, series de prueba e historial.
+
 ## 1.0.0.3 — 01/12/2026
 - El PDF se genera con **MigraDoc + PDFsharp** (licencia MIT), la misma tecnología que usa
   ContaPlus, con tipografías del sistema. Ya no depende de la fuente Lato ni de archivos de
