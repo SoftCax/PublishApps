@@ -1,0 +1,35 @@
+FV 3800 - Beneficiario Final
+Desarrollado por SoftCax Peru
+Version 1.0.0.0
+
+REQUISITOS
+----------
+- Windows x64.
+- Microsoft Excel x64 (Microsoft 365, Excel 2019/2021 o superior).
+- .NET Framework 4.7 o superior.
+- Google Chrome instalado para usar el acceso automatico a SUNAT SOL.
+- Conexion a Internet para consultas RUC/DNI y para SUNAT SOL.
+
+INSTALACION
+-----------
+1. Instale primero el certificado de confianza SoftCaxPeru.cer:
+   - Ejecute "Instalar-Certificado.bat" (no requiere permisos de administrador; instala el certificado para el usuario actual).
+   - Si Windows muestra una advertencia de seguridad, confirme la instalacion del certificado.
+   - Alternativa manual: doble clic en SoftCaxPeru.cer > Instalar certificado > Usuario actual > Colocar todos los certificados en el siguiente almacen > Examinar > Entidades de confianza del publicador. Repita tambien en Entidades de certificacion raiz de confianza.
+
+2. Ejecute "setup.exe" y siga las instrucciones del instalador.
+   - Si Excel muestra un aviso de complemento, acepte y habilite el complemento.
+   - Abra Excel y ubique la pestana "FV 3800" en la cinta.
+
+3. Activacion obligatoria:
+   - La primera vez que abra el complemento en un equipo, se mostrara el codigo de este equipo.
+   - Copie el codigo y solicite su licencia a SoftCax Peru por WhatsApp (977109374) o correo (softcax.pe@gmail.com).
+   - SoftCax Peru genera la licencia con la hoja de Google (ver LICENCIA-GOOGLE-SHEET.md).
+   - Ingrese la licencia, acepte los terminos y condiciones y pulse "Activar".
+
+NOTAS IMPORTANTES
+-----------------
+- No comparta ni copie el archivo SoftCaxPeru.pfx; es la clave privada de firma.
+- El certificado incluido es autofirmado (CN=SoftCax Peru). Para distribucion masiva se recomienda reemplazarlo por un certificado de firma de codigo emitido por una entidad certificadora reconocida.
+- La licencia queda vinculada al equipo. Si cambia de computadora o hardware principal, solicite una nueva licencia presentando el nuevo codigo.
+- Los archivos generados (_CT_, _GE_ e _IA_) se guardan en la carpeta configurada por el usuario. La carga en SUNAT SOL es manual.
